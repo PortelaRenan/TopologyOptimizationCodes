@@ -6,9 +6,9 @@ clc; clear; close all
 
 nx = 81; % nodes number in x
 ny = 51; % nodes number in y
-Lx = 80/1000; % length in x [mm]
-Ly = 50/1000; % length in y [mm]
-Lz = 1/1000; % length in z [mm]
+Lx = 80/1000; % length in x [m]
+Ly = 50/1000; % length in y [m]
+Lz = 1/1000; % length in z [m]
 ex = nx - 1; % element number in x
 ey = ny - 1; % element number in y
 
