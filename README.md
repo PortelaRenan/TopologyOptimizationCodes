@@ -39,14 +39,15 @@ They are meant as **study material**: short, self-contained scripts that show ho
 
 The file names follow the pattern `method_criterion_geometry`, so `beso_frequency_geometry02.m` is the BESO code with a natural frequency criterion for the second geometry.
 
-<!--
 ## 🖼️ Results
-Add the final topologies here. Save the images in an images/ folder, for example:
 
-| ESO, compliance | BESO, compliance | BESO, frequency |
+Final layouts of three of the cases (dark = material kept):
+
+| ESO, stress (`eso_stress.m`) | ESO, compliance (`eso_compliance.m`) | BESO, compliance (`beso_compliance_geometry01.m`) |
 |:---:|:---:|:---:|
-| ![ESO](images/eso_compliance.png) | ![BESO](images/beso_compliance.png) | ![Frequency](images/beso_frequency.png) |
--->
+| ![ESO stress](images/eso_stress.png) | ![ESO compliance](images/eso_compliance.png) | ![BESO compliance](images/beso_compliance_geometry01.png) |
+
+The ESO compliance layout has thin, one-element-wide members, as is typical when no sensitivity filter is used; BESO, which can also add material back, gives a cleaner truss-like layout here. Images were produced by running the scripts in GNU Octave 8.4 and redrawing the final element set.
 
 ## 🧠 Methods
 
